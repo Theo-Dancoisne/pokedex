@@ -1,0 +1,21 @@
+[_]
+schema-version = "0.2"
+version = "1.0.0"
+
+[io.buildpacks]
+builder = "paketobuildpacks/builder-jammy-base"
+
+[[io.buildpacks.group]]
+uri = "paketo-buildpacks/web-servers"
+
+[[io.buildpacks.build.env]]
+name="BP_NODE_RUN_SCRIPTS"
+value="build"
+
+[[io.buildpacks.build.env]]
+name="BP_WEB_SERVER"
+value="nginx"
+
+[[io.buildpacks.build.env]]
+name="BP_WEB_SERVER_ROOT"
+value="dist"
